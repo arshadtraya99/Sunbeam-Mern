@@ -1,0 +1,495 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sunbeam Infotech - College Admission</title>
+
+    <!-- Bootstrap CSS Only -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f7fc;
+        }
+
+        /* Header */
+        .navbar {
+            background-color: #15365b;
+            padding: 15px 0;
+        }
+
+        .logo {
+            width: 40px;
+            height: 40px;
+            background-color: #ffc107;
+            color: #15365b;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+
+        .navbar-brand {
+            color: white;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+
+        .navbar-brand:hover {
+            color: white;
+        }
+
+        .navbar-nav .nav-link {
+            color: white;
+            margin-left: 15px;
+        }
+
+        .navbar-nav .nav-link:hover {
+            color: #ffc107;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 350px;
+            background:
+                linear-gradient(rgba(10, 35, 65, 0.8),
+                rgba(10, 35, 65, 0.8)),
+                url("https://dfhe5ze0n4pxu.cloudfront.net/College/Background-Images/Background-Image-1718887098142.jpg")
+                center/cover no-repeat;
+
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: white;
+            padding: 50px 20px;
+        }
+
+        .hero h1 {
+            font-size: 36px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            font-size: 17px;
+            margin-bottom: 20px;
+        }
+
+        .hero .btn {
+            background-color: #ffc107;
+            color: #15365b;
+            font-weight: bold;
+            border: none;
+            padding: 10px 25px;
+        }
+
+        /* Courses Section */
+        .courses {
+            padding: 60px 0;
+            background-color: #f4f7fc;
+            text-align: center;
+        }
+
+        .section-title {
+            color: #15365b;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .section-description {
+            color: #777;
+            margin-bottom: 35px;
+        }
+
+        .course-card {
+            background-color: white;
+            padding: 30px 20px;
+            border-radius: 8px;
+            height: 100%;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+            border-bottom: 4px solid #ffc107;
+        }
+
+        .course-icon {
+            font-size: 35px;
+            margin-bottom: 15px;
+        }
+
+        .course-card h5 {
+            color: #15365b;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        .course-card p {
+            color: #777;
+            font-size: 14px;
+        }
+
+        /* Admission Section */
+        .admission {
+            background-color: #eaf1f9;
+            padding: 60px 15px;
+        }
+
+        .admission-form {
+            background-color: white;
+            padding: 30px;
+            border-radius: 8px;
+            max-width: 550px;
+            margin: auto;
+            box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-label {
+            font-weight: bold;
+            color: #15365b;
+            font-size: 14px;
+        }
+
+        .form-control,
+        .form-select {
+            font-size: 14px;
+            padding: 10px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            background-color: #15365b;
+            color: white;
+            font-weight: bold;
+            padding: 10px;
+        }
+
+        .submit-btn:hover {
+            background-color: #244f7e;
+            color: white;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #15365b;
+            color: white;
+            text-align: center;
+            padding: 30px 15px;
+        }
+
+        footer h5 {
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        footer p {
+            font-size: 14px;
+            margin-bottom: 6px;
+        }
+
+        .copyright {
+            border-top: 1px solid rgba(255, 255, 255, 0.2);
+            margin-top: 20px;
+            padding-top: 15px;
+        }
+
+
+    </style>
+</head>
+
+<body>
+
+    <!-- Header -->
+    <nav class="navbar">
+        <div class="container">
+
+            <a class="navbar-brand" href="#home">
+
+                <div class="logo">S</div>
+
+                <div>
+                    <div>Sunbeam Infotech</div>
+                    <small style="font-size: 10px;">
+                        Empowering Careers Through Technology
+                    </small>
+                </div>
+
+            </a>
+
+            <div class="navbar-nav flex-row">
+
+                <a class="nav-link" href="#home">Home</a>
+
+                <a class="nav-link" href="#courses">Courses</a>
+
+                <a class="nav-link" href="#admission">Admission</a>
+
+                <a class="nav-link" href="#contact">Contact</a>
+
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- Welcome Section -->
+    <section class="hero" id="home">
+
+        <div class="container">
+
+            <h1>Welcome to Sunbeam Infotech</h1>
+
+            <p>
+                Build your future with quality education,
+                expert faculty, industry-oriented training
+                and excellent career opportunities.
+            </p>
+
+            <a href="#admission" class="btn">
+                Apply for Admission
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- Courses Section -->
+    <section class="courses" id="courses">
+
+        <div class="container">
+
+            <h2 class="section-title">Our Courses</h2>
+
+            <p class="section-description">
+                Explore our professional training programs and career-oriented courses.
+            </p>
+
+            <div class="row g-4">
+
+                <div class="col-md-4">
+
+                    <div class="course-card">
+
+                        <div class="course-icon">💻</div>
+
+                        <h5>CDAC Courses</h5>
+
+                        <p>
+                            Professional postgraduate diploma programs
+                            designed to develop advanced IT skills and
+                            prepare students for careers in the software industry.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="course-card">
+
+                        <div class="course-icon">🎓</div>
+
+                        <h5>Internship Courses</h5>
+
+                        <p>
+                            Gain practical industry experience through
+                            hands-on projects, technical training and
+                            real-world application development.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-4">
+
+                    <div class="course-card">
+
+                        <div class="course-icon">📊</div>
+
+                        <h5>Modular Courses</h5>
+
+                        <p>
+                            Learn specific technologies and programming
+                            skills through short-term, focused training
+                            programs designed for professional development.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Admission Enquiry Section -->
+    <section class="admission" id="admission">
+
+        <div class="container">
+
+            <div class="text-center mb-4">
+
+                <h2 class="section-title">Admission Enquiry</h2>
+
+                <p class="section-description mb-0">
+                    Fill out the form below to enquire about admissions.
+                </p>
+
+            </div>
+
+
+            <form class="admission-form">
+
+                <div class="mb-3">
+
+                    <label for="name" class="form-label">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        class="form-control"
+                        id="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="mb-3">
+
+                    <label for="email" class="form-label">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        class="form-control"
+                        id="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="mb-3">
+
+                    <label for="phone" class="form-label">
+                        Phone Number
+                    </label>
+
+                    <input
+                        type="tel"
+                        class="form-control"
+                        id="phone"
+                        placeholder="Enter your phone number"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="mb-3">
+
+                    <label for="course" class="form-label">
+                        Select Course
+                    </label>
+
+                    <select class="form-select" id="course" required>
+
+                        <option value="" selected disabled>
+                            -- Select a Course --
+                        </option>
+
+                        <option value="CDAC">
+                            CDAC Courses
+                        </option>
+
+                        <option value="Internship">
+                            Internship Courses
+                        </option>
+
+                        <option value="Modular">
+                            Modular Courses
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="mb-3">
+
+                    <label for="address" class="form-label">
+                        Address
+                    </label>
+
+                    <textarea
+                        class="form-control"
+                        id="address"
+                        rows="3"
+                        placeholder="Enter your address"
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button type="submit" class="btn submit-btn">
+                    Submit Enquiry
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer id="contact">
+
+        <div class="container">
+
+            <h5>Sunbeam Infotech</h5>
+
+            <p>Address: Pune, Maharashtra, India</p>
+
+            <p>Email: info@sunbeaminfo.in</p>
+
+            <p>Phone: +91 20 2440 3065</p>
+
+            <div class="copyright">
+
+                <p>
+                    &copy; 2026 Sunbeam Infotech. All Rights Reserved.
+                </p>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>
