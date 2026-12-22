@@ -1,0 +1,306 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f3f4fb;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Main Container */
+
+.container {
+    width: 100%;
+    max-width: 680px;
+
+    background: #ffffff;
+    padding: 30px;
+
+    border-radius: 20px;
+    border: 1px solid #e5e5f0;
+
+    box-shadow: 0 8px 25px rgba(40, 40, 90, 0.08);
+}
+
+/* Heading */
+
+h1 {
+    text-align: center;
+    color: #25254a;
+
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #88889b;
+
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+/* Input Section */
+
+.input-section {
+    display: flex;
+    gap: 12px;
+
+    margin-bottom: 22px;
+}
+
+.input-section input {
+    flex: 1;
+    min-width: 0;
+
+    padding: 13px 15px;
+    font-size: 15px;
+
+    border: 1px solid #dcdceb;
+    border-radius: 10px;
+
+    outline: none;
+    background: #fafaff;
+}
+
+.input-section input:focus {
+    border-color: #7865db;
+}
+
+.add-btn {
+    background: #7259d9;
+    color: white;
+
+    border: none;
+    padding: 12px 22px;
+
+    font-size: 15px;
+    font-weight: bold;
+
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.add-btn:hover {
+    background: #5e45c1;
+}
+
+/* Statistics */
+
+.stats {
+    display: flex;
+    gap: 15px;
+
+    margin-bottom: 22px;
+}
+
+.stat-box {
+    flex: 1;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 15px;
+    border-radius: 12px;
+}
+
+.total {
+    background: #edf2ff;
+    color: #4059a7;
+}
+
+.completed {
+    background: #eaf8f0;
+    color: #24834a;
+}
+
+.stat-box span {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.stat-box p {
+    font-size: 12px;
+    margin-bottom: 3px;
+    color: #77778a;
+}
+
+.stat-box h3 {
+    font-size: 20px;
+    color: #292943;
+}
+
+/* Task List */
+
+.task-list {
+    display: flex;
+    flex-direction: column;
+    gap: 11px;
+}
+
+.task {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    padding: 12px 14px;
+    min-height: 58px;
+
+    border: 1px solid #e5e5ee;
+    border-radius: 11px;
+
+    background: #ffffff;
+    transition: 0.2s;
+}
+
+.task:hover {
+    border-color: #b9afea;
+}
+
+/* Checkbox */
+
+.task-checkbox {
+    width: 19px;
+    height: 19px;
+
+    accent-color: #6754d6;
+    cursor: pointer;
+
+    flex-shrink: 0;
+}
+
+/* Task Text */
+
+.task span {
+    flex: 1;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: #303044;
+    overflow-wrap: anywhere;
+}
+
+/* Completed Task */
+
+.task.done {
+    background: #eaf8f0;
+    border-color: #d8efdf;
+}
+
+.task.done span {
+    color: #829389;
+    text-decoration: line-through;
+}
+
+/* Action Buttons */
+
+.actions {
+    display: flex;
+    gap: 7px;
+    flex-shrink: 0;
+}
+
+.actions button {
+    padding: 8px 12px;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 13px;
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+/* Edit Button */
+
+.edit-btn {
+    background: #eeeaff;
+    color: #7259d9;
+}
+
+.edit-btn:hover {
+    background: #dcd4ff;
+}
+
+/* Delete Button */
+
+.delete-btn {
+    background: #ffeded;
+    color: #df4545;
+}
+
+.delete-btn:hover {
+    background: #ffd4d4;
+}
+
+/* Footer */
+
+.footer {
+    text-align: center;
+
+    color: #9999aa;
+    font-size: 12px;
+
+    margin-top: 22px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 500px) {
+
+    .container {
+        padding: 20px 15px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .stats {
+        gap: 10px;
+    }
+
+    .stat-box {
+        padding: 12px 8px;
+        gap: 7px;
+    }
+
+    .stat-box span {
+        font-size: 20px;
+    }
+
+    .stat-box h3 {
+        font-size: 17px;
+    }
+
+    .task {
+        gap: 8px;
+        padding: 10px;
+    }
+
+    .task span {
+        font-size: 13px;
+    }
+
+    .actions {
+        gap: 4px;
+    }
+
+    .actions button {
+        padding: 7px 8px;
+        font-size: 11px;
+    }
+}

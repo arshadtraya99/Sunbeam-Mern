@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My To-Do List</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <!-- Heading -->
+        <h1>📋 My To-Do List</h1>
+
+        <p class="subtitle">
+            Organize your day, one task at a time.
+        </p>
+
+        <!-- Input Section -->
+        <div class="input-section">
+
+            <input
+                type="text"
+                id="task"
+                placeholder="Enter a new task..."
+            >
+
+            <button class="add-btn" id="add-btn">
+                + Add
+            </button>
+
+        </div>
+
+        <!-- Statistics -->
+        <div class="stats">
+
+            <div class="stat-box total">
+
+                <span>☷</span>
+
+                <div>
+                    <p>Total Tasks</p>
+                    <h3 id="counter">0</h3>
+                </div>
+
+            </div>
+
+            <div class="stat-box completed">
+
+                <span>✔</span>
+
+                <div>
+                    <p>Completed</p>
+                    <h3 id="completed-counter">0</h3>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Task List -->
+        <div id="task-list" class="task-list">
+
+        </div>
+
+        <!-- Footer -->
+        <p class="footer">
+            Keep going! You're making progress 🚀
+        </p>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

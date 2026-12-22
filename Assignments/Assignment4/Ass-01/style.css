@@ -1,0 +1,176 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f6fd;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.container {
+    width: 100%;
+    max-width: 1250px;
+}
+
+/* Main Counter Box */
+
+.counter-box {
+    background-color: white;
+    border: 2px solid #e1e7f0;
+    border-radius: 35px;
+    padding: 50px 40px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+    margin-bottom: 120px;
+}
+
+h1 {
+    text-align: center;
+    font-size: 55px;
+    margin-bottom: 70px;
+    color: black;
+}
+
+/* Counter Display */
+
+.counter-display {
+    background-color: #eeeeef;
+    border-radius: 30px;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 110px;
+    font-weight: bold;
+    margin-bottom: 60px;
+}
+
+/* Buttons */
+
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+button {
+    flex: 1;
+    padding: 30px 15px;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.decrement {
+    background-color: #dc291b;
+}
+
+.increment {
+    background-color: #219638;
+}
+
+.reset {
+    background-color: #777b7a;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* Value Boxes */
+
+.values {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.value-box {
+    flex: 1;
+    background-color: white;
+    border: 2px solid #e1e7f0;
+    border-radius: 25px;
+    padding: 35px 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+.value-box h2 {
+    font-size: 85px;
+    margin-bottom: 20px;
+}
+
+.value-box p {
+    font-size: 25px;
+    color: #222;
+}
+
+.positive {
+    color: green;
+}
+
+.negative {
+    color: #c91919;
+}
+
+.zero {
+    color: black;
+}
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .counter-box {
+        padding: 30px 20px;
+        margin-bottom: 40px;
+    }
+
+    h1 {
+        font-size: 30px;
+        margin-bottom: 40px;
+    }
+
+    .counter-display {
+        height: 160px;
+        font-size: 75px;
+        margin-bottom: 35px;
+    }
+
+    .buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    button {
+        font-size: 22px;
+        padding: 18px;
+    }
+
+    .values {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .value-box h2 {
+        font-size: 60px;
+    }
+
+    .value-box p {
+        font-size: 20px;
+    }
+}
