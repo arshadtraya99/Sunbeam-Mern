@@ -2,6 +2,8 @@ const express = require('express')
 const dotenv = require('dotenv')
 const app = express()
 dotenv.config()
+const PORT = process.env.PORT || 8000
+
 app.use(express.json())
 
 //-------------user routes--------------------------------------
@@ -21,6 +23,6 @@ app.use('/course' , course);
 
 
 
-app.listen(process.env.PORT || 8000 , () => {
+app.listen(PORT , () => {
     console.log('Server is running of Port : ' , process.env.PORT);
 })
